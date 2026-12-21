@@ -1,0 +1,14 @@
+fractions = [0.001, 0.01, 0.05, 0.1]
+fraction = 0.01
+method = "srs"
+ci_method = "clt"
+confidence = 0.95
+replicates = 200
+min_valid = 0.95
+red_below = 10
+yellow_below = 30
+max_relative_halfwidth = 0.1
+
+[connection]
+host = "localhost"
+port = 5432

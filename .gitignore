@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Python tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# Database dumps
+*.dump
+*.backup
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+#docs
+docs/
