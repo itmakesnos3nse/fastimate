@@ -1,0 +1,10 @@
+services:
+  fastimate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: fastimate:dev
+
+    ports:
+      - "127.0.0.1:8501:8501"
