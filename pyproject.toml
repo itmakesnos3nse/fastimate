@@ -4,9 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fastimate"
-version = "0.1.0"
-requires-python = ">=3.11"
-dependencies = ["numpy>=1.26", "psycopg[binary]>=3.2", "sqlglot>=26", "streamlit>=1.45"]
+version = "1.1.0"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "numpy==2.5.5",
+    "psycopg[binary]==3.3.10",
+    "sqlglot==30.41.0",
+    "streamlit==1.68.0"
+]
 
 [tool.setuptools.package-data]
 fastimate = ["config.toml"]
