@@ -1,5 +1,3 @@
-"""Design-based totals and ratios on one ordered-by-stratum sample."""
-
 from statistics import NormalDist
 
 import numpy as np

@@ -1,5 +1,3 @@
-"""Translate a small PostgreSQL SELECT grammar to a parameterized projection."""
-
 from decimal import Decimal
 
 import sqlglot

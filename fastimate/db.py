@@ -1,5 +1,3 @@
-"""Prepare and describe one static PostgreSQL table."""
-
 import json
 import uuid
 
